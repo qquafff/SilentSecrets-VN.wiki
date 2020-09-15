@@ -14,9 +14,11 @@
 
 | Member 3 Name | Role | Date | Hours | What did you do? |
 |----|-------|-------|-------|------|
-| Eetu | Artist | - | - | - |
-
-
+| Eetu | Artist | 7.9.2020 | 5 | Planning |
+| Eetu | Artist | 8.9.2020 | 5 | Planning |
+| Eetu | Artist | 9.9.2020 | 5 | Planning |
+| Eetu | Artist | 10.9.2020 | 4 | sketching Hamamoto Yoshiko |
+| Eetu | Artist | 11.9.2020 | 4 | Outlines & little bit of coloring for Hamamoto Yoshiko |
 
 
 | Member 4 Name | Role | Date | Hours | What did you do? |
