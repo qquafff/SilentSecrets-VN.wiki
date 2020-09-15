@@ -12,6 +12,10 @@
 | Dani | Programmer | 7.9.2020 | 5 | Planning |
 | Dani | Programmer | 8.9.2020 | 5 | Planning |
 | Dani | Programmer | 9.9.2020 | 5 | Planning |
+| Dani | Programmer | 10.9.2020 | 5 | Started making Map System |
+| Dani | Programmer | 11.9.2020 | 5 | Continued the map system |
+| Dani | Programmer | 14.9.2020 | 5 | Continued the map system |
+| Dani | Programmer | 15.9.2020 | 5 | Finishing the map system and starting interaction system |
 
 
 
