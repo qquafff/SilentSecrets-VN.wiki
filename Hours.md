@@ -1,7 +1,10 @@
 | Member 1 Name | Role | Date | Hours | What did you do? |
 |----|-------|-------|-------|------|
-| Jonas | - | - | - | - | 
-
+| Jonas | Leader & Sound | 7.9.2020 | 5 | Planning | 
+| Jonas | Leader & Sound | 8.9.2020 | 5 | Planning |
+| Jonas | Leader & Sound | 9.9.2020 | 5 | Planning |
+| Jonas | Leader & Sound | 14.9.2020 | 2 | Making music |
+| Jonas | Leader & Sound | 15.9.2020 | 2 | Making music |
 
 
 | Member 2 Name | Role | Date | Hours | What did you do? |
