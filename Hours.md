@@ -12,14 +12,14 @@
 
 | Member 3 Name | Role | Date | Hours | What did you do? |
 |----|-------|-------|-------|------|
-
+| Eetu | Artist | - | - | - |
 
 
 
 
 | Member 4 Name | Role | Date | Hours | What did you do? |
 |----|-------|-------|-------|------|
-
+| Misca | Artist | - | - | - |
 
 
 
