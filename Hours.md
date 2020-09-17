@@ -29,7 +29,8 @@
 | Eetu | Artist | 10.9.2020 | 4 | Sketching Hamamoto Yoshiko |
 | Eetu | Artist | 11.9.2020 | 4 | Outlines & little bit of coloring for Hamamoto Yoshiko |
 | Eetu | Artist | 14.9.2020 | 4 | Finished Hamamoto Yoshiko |
-| Eetu | Artist | 15.9.2020 | 5 | Sketching Taketa Kiyoko |
+| Eetu | Artist | 15.9.2020 | 5 | Sketching Taketa Kiyokos upper body |
+| Eetu | Artist | 16.9.2020 | 5 | Sketching Taketa Kiyokos lower body & clothes |
 
 
 | Member 4 Name | Role | Date | Hours | What did you do? |
