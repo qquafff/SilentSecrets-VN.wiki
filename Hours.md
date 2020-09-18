@@ -31,6 +31,8 @@
 | Eetu | Artist | 14.9.2020 | 4 | Finished Hamamoto Yoshiko |
 | Eetu | Artist | 15.9.2020 | 5 | Sketching Taketa Kiyokos upper body |
 | Eetu | Artist | 16.9.2020 | 5 | Sketching Taketa Kiyokos lower body & clothes |
+| Eetu | Artist | 17.9.2020 | 5 | Sketching Taketa Kiyokos hands & redesigned clothes |
+
 
 
 | Member 4 Name | Role | Date | Hours | What did you do? |
