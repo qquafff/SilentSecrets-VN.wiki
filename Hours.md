@@ -32,6 +32,8 @@
 | Eetu | Artist | 15.9.2020 | 5 | Sketching Taketa Kiyokos upper body |
 | Eetu | Artist | 16.9.2020 | 5 | Sketching Taketa Kiyokos lower body & clothes |
 | Eetu | Artist | 17.9.2020 | 5 | Sketching Taketa Kiyokos hands & redesigned clothes |
+| Eetu | Artist | 18.9.2020 | 3 | drawing outlines and coloring Taketa Kiyoko |
+| Eetu | Artist | 19.9.2020 | 2 | redesigned jacket & hands |
 
 
 
