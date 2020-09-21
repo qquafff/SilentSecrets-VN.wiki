@@ -5,7 +5,9 @@
 | Jonas | Leader & Sound | 9.9.2020 | 5 | Planning |
 | Jonas | Leader & Sound | 14.9.2020 | 2 | Making music |
 | Jonas | Leader & Sound | 15.9.2020 | 2 | Making music |
-
+| Jonas | Leader & Sound | 16.9.2020 | 5 | Making music |
+| Jonas | Leader & Sound | 17.9.2020 | 5 | Making music |
+| Jonas | Leader & Sound | 18.9.2020 | 4 | Making music |
 
 | Member 2 Name | Role | Date | Hours | What did you do? |
 |----|-------|-------|-------|------|
