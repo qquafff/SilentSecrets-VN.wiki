@@ -18,9 +18,10 @@
 | Dani | Programmer | 11.9.2020 | 5 | Continued the map system |
 | Dani | Programmer | 14.9.2020 | 5 | Continued the map system |
 | Dani | Programmer | 15.9.2020 | 5 | Finishing the map system and starting interaction system |
-| Dani | Programmer | 16.9.2020 | 6 | Making the interaction system |
-| Dani | Programmer | 17.9.2020 | 6 | Continuing the interaction system |
-
+| Dani | Programmer | 16.9.2020 | 6 | Making the dialogue system |
+| Dani | Programmer | 17.9.2020 | 6 | Started the dialogue system again with VIDE |
+| Dani | Programmer | 18.9.2020 | 6 | Continuing the dialogue system |
+| Dani | Programmer | 21.9.2020 | 6 | Still doing the dialogue system |
 
 
 | Member 3 Name | Role | Date | Hours | What did you do? |
