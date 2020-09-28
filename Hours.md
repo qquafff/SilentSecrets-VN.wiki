@@ -27,6 +27,10 @@
 | Dani | Programmer | 17.9.2020 | 6 | Started the dialogue system again with VIDE |
 | Dani | Programmer | 18.9.2020 | 6 | Continuing the dialogue system |
 | Dani | Programmer | 21.9.2020 | 6 | Still doing the dialogue system |
+| Dani | Programmer | 22.9.2020 | 6 | Finishing the dialogue system |
+| Dani | Programmer | 23.9.2020 | 6 | Started doing the save system |
+| Dani | Programmer | 24.9.2020 | 6 | Continuing the save system |
+| Dani | Programmer | 25.9.2020 | 6 | Continuing the save system |
 
 
 | Member 3 Name | Role | Date | Hours | What did you do? |
