@@ -12,7 +12,7 @@
 | Jonas | Leader & Sound | 22.9.2020 | 2 | Making sound |
 | Jonas | Leader & Sound | 23.9.2020 | 5 | Making sound |
 | Jonas | Leader & Sound | 24.9.2020 | 5 | Making sound |
-| Jonas | Leader & Sound | 15.9.2020 | 3 | Making sound |
+| Jonas | Leader & Sound | 25.9.2020 | 3 | Making sound |
 
 | Member 2 Name | Role | Date | Hours | What did you do? |
 |----|-------|-------|-------|------|
