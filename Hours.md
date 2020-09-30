@@ -51,6 +51,9 @@
 | Eetu | Artist | 24.9.2020 | 6 | Designing hair & face for Hirabayashi Hisano |
 | Eetu | Artist | 25.9.2020 | 5 | Drawing folds in clothes & redisigned hoodie for Hirabayashi Hisano |
 | Eetu | Artist | 26.9.2020 | 6 | Outlines and coloring for Hirabayashi Hisano |
+| Eetu | Artist | 28.9.2020 | 3 | Sketching ___ |
+| Eetu | Artist | 29.9.2020 | 6 | Sketching clothes for ___ |
+| Eetu | Artist | 30.9.2020 | 6 | Designing Hair & hands for __ |
 
 
 
