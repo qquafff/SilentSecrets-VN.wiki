@@ -31,6 +31,9 @@
 | Dani | Programmer | 23.9.2020 | 6 | Started doing the save system |
 | Dani | Programmer | 24.9.2020 | 6 | Continuing the save system |
 | Dani | Programmer | 25.9.2020 | 6 | Continuing the save system |
+| Dani | Programmer | 28.9.2020 | 6 | Almost done with the save system? |
+| Dani | Programmer | 29.9.2020 | 6 | Done with the save system(?) |
+| Dani | Programmer | 30.9.2020 | 6 | Adding more dialogue |
 
 
 | Member 3 Name | Role | Date | Hours | What did you do? |
