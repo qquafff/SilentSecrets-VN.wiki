@@ -59,6 +59,11 @@
 | Eetu | Artist | 30.9.2020 | 6 | Designing Hair & hands for Nishizaka Chika |
 | Eetu | Artist | 1.10.2020 | 2 | changed hand  positions for Nishizaka Chika |
 | Eetu | Artist | 2.10.2020 | 5 |  |
+| Eetu | Artist | 5.10.2020 | 5 |  |
+| Eetu | Artist | 6.10.2020 | 5 |  |
+| Eetu | Artist | 7.10.2020 | 5 |  |
+| Eetu | Artist | 8.10.2020 | 5 |  |
+| Eetu | Artist | 9.10.2020 | 5 |  |
 
 
 
