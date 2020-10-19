@@ -57,7 +57,7 @@
 | Eetu | Artist | 28.9.2020 | 3 | Sketching Nishizaka Chika |
 | Eetu | Artist | 29.9.2020 | 6 | Sketching clothes for Nishizaka Chika |
 | Eetu | Artist | 30.9.2020 | 6 | Designing Hair & hands for Nishizaka Chika |
-| Eetu | Artist | 1.10.2020 | 5 | changed hand  positions for Nishizaka Chika |
+| Eetu | Artist | 1.10.2020 | 2 | changed hand  positions for Nishizaka Chika |
 | Eetu | Artist | 2.10.2020 | 5 |  |
 
 
