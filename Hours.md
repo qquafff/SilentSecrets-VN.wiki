@@ -64,6 +64,8 @@
 | Eetu | Artist | 7.10.2020 |  |  |
 | Eetu | Artist | 8.10.2020 |  |  |
 | Eetu | Artist | 9.10.2020 |  |  |
+| Eetu | Artist | 19.10.2020 |  |  |
+| Eetu | Artist | 20.10.2020 | 5 | Pitch deck |
 
 
 
