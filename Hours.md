@@ -69,7 +69,33 @@
 
 | Member 4 Name | Role | Date | Hours | What did you do? |
 |----|-------|-------|-------|------|
-| Misca | Artist | - | - | - |
+| Misca| Artist | 7.9.2020 | 5 | Planning |
+| Misca| Artist | 8.9.2020 | 5 | designed character hamamoto yoshiko |
+| Misca| Artist | 9.9.2020 | 5 | redesigned character Hamamoto yoshiko|
+| Misca| Artist | 10.9.2020 | 4 | Wrote story for hamamoto yoshiko|
+| Misca| Artist | 11.9.2020 | 4 | wrote story for hamamoto yoshiko |
+| Misca| Artist | 14.9.2020 | 4 | designed hirabayashi hisano |
+| Misca| Artist | 15.9.2020 | 5 | wrote story for hirabayashi hisano |
+| Misca| Artist | 16.9.2020 | 5 | wrote story for hirabayashi hisano |
+| Misca | Artist | 17.9.2020 | 5 | designed taketa kiyoko and the logo |
+| Misca| Artist | 18.9.2020 | 3 | wrote story for taketa kiyoko |
+| Misca| Artist | 19.9.2020 | 2 | started drawing the cafe background |
+| Misca| Artist | 21.9.2020 | 3 | made adjustments to the character sheets |
+| Misca| Artist | 23.9.2020 | 5 | designed nishizaka chika |
+| Misca| Artist | 24.9.2020 | 6 | designed and made the hud |
+| Misca| Artist | 25.9.2020 | 5 | redesigned nishizaka chika |
+| Misca| Artist | 26.9.2020 | 6 | dialogue and backgrounds |
+| Misca| Artist | 28.9.2020 | 3 | wrote story for nishizaka chika |
+| Misca| Artist | 29.9.2020 | 6 | high concept document|
+| Misca| Artist | 30.9.2020 | 6 | finished the cafe|
+| Misca| Artist | 1.10.2020 | 3 | lore |
+| Misca| Artist | 2.10.2020 |  |  |
+| Misca| Artist | 5.10.2020 | 4 | high concept document |
+| Misca| Artist | 6.10.2020 |  |  |
+| Misca| Artist | 7.10.2020 |  |  |
+| Misca| Artist | 8.10.2020 |  |  |
+| Misca| Artist | 9.10.2020 |  |  |
+
 
 
 
