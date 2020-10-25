@@ -34,6 +34,20 @@
 | Dani | Programmer | 28.9.2020 | 6 | Almost done with the save system? |
 | Dani | Programmer | 29.9.2020 | 6 | Done with the save system(?) |
 | Dani | Programmer | 30.9.2020 | 6 | Adding more dialogue |
+| Dani | Programmer | 1.10.2020 | 6 | Added more characters to scenes|
+| Dani | Programmer | 2.10.2020 | 6 |  |
+| Dani | Programmer | 5.10.2020 | 6 |  |
+| Dani | Programmer | 6.10.2020 | 6 |  |
+| Dani | Programmer | 7.10.2020 | 6 |  |
+| Dani | Programmer | 8.10.2020 | 6 |  |
+| Dani | Programmer | 9.10.2020 | 6 |  |
+| Dani | Programmer | 12.10.2020 | 6 | Bug Fixes |
+| Dani | Programmer | 13.10.2020 | 6 | Testing |
+| Dani | Programmer | 14.10.2020 |  ||
+| Dani | Programmer | 15.10.2020 |  ||
+| Dani | Programmer | 16.10.2020 |  ||
+| Dani | Programmer | 19.10.2020 | 6 | SWOT, Helped with Pitch deck, did some finishing touches|
+| Dani | Programmer | 20.10.2020 | 6 | Finishing touches |
 
 
 | Member 3 Name | Role | Date | Hours | What did you do? |
